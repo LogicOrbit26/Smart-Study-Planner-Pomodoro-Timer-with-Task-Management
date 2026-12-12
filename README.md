@@ -68,3 +68,4 @@ mvn test
 2. Install the **Extension Pack for Java** (`vscjava.vscode-java-pack`) if not already installed.
 3. Wait for VS Code's Java Language Server to import `pom.xml`.
 4. Open `src/main/java/com/smartstudyplanner/Main.java` and click **Run** above `public static void main(String[] args)`, or press `F5`.
+
