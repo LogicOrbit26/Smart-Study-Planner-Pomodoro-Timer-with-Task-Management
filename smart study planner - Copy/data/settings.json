@@ -1,0 +1,9 @@
+{
+  "focusDurationMinutes": 25,
+  "shortBreakDurationMinutes": 5,
+  "longBreakDurationMinutes": 15,
+  "sessionsBeforeLongBreak": 4,
+  "dailyStudyGoalMinutes": 120,
+  "soundNotificationsEnabled": true,
+  "themePresetName": "FOREST_SAGE"
+}

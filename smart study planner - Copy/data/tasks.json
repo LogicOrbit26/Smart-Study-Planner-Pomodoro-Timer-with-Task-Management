@@ -1,0 +1,15 @@
+[
+  {
+    "id": "0955426d-fd22-44a9-a939-523aaca148e0",
+    "title": "java micro project",
+    "subject": "java",
+    "description": "",
+    "priority": "LOW",
+    "dueDate": "2026-12-15",
+    "estimatedPomodoros": 2,
+    "completedPomodoros": 0,
+    "status": "COMPLETED",
+    "createdAt": "2026-12-12T00:55:47.4868454",
+    "updatedAt": "2026-12-12T00:59:34.2006494"
+  }
+]
